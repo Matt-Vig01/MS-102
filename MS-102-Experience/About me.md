@@ -12,6 +12,20 @@ Hey there, my name is Matteo Vigliotti, I am described by many as a 'Diplomatic 
 # MS365 systems administration portfolio
 On the **07/09/2026** I took up a training course in ***Administration et sécurisation Microsoft 365*** at Bruxelles Formation's ***DigiCity*** successfuly completing the this course on the **05/10/2026**. This intensive 4-week training assisted me in preparing for ***Microsoft's MS-102 Administration Expert certification***, which I passed with success on the **23/11/2026** Through the following comprehensive portfolio, I hope to demonstrate the practical the skills and knowledge I have acquired throughout my training journey and career path.
 
+# Development Roadmap
+
+## My ongoing learning objectives include:
+
+- Expanding practical Microsoft 365 administration experience.
+
+- Developing advanced Microsoft Entra ID and identity security skills.
+
+- Building Azure infrastructure and networking projects.
+
+- Strengthening Windows Server and Active Directory administration.
+
+- Preparing for the Microsoft Azure Administrator (AZ-104) certification.
+
 # Technical Skills & Technologies
 
 ## Virtualisation with Hyper-V
@@ -93,17 +107,3 @@ Security Monitoring
 - PowerShell
 
 - Hyper-V
-
-# Development Roadmap
-
-## My ongoing learning objectives include:
-
-- Expanding practical Microsoft 365 administration experience.
-
-- Developing advanced Microsoft Entra ID and identity security skills.
-
-- Building Azure infrastructure and networking projects.
-
-- Strengthening Windows Server and Active Directory administration.
-
-- Preparing for the Microsoft Azure Administrator (AZ-104) certification.
