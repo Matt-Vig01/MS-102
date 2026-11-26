@@ -63,5 +63,33 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 <img width="548" height="409" alt="VM Setup 4" src="https://github.com/user-attachments/assets/2e5af198-addb-4cbe-9067-d3eb4d2739df" />
 <figcaption>
    
-   Figure 5: 4 GB of dynamic host RAM were assigned, keeping it dynamic stops unnecessary resource usage keeping the VM light-weight. 
+   Figure 5: **4 GB** of dynamic host RAM were assigned, keeping it dynamic stops unnecessary resource usage keeping the VM light-weight. 
 </figure>
+
+# Step 5:
+<figure>
+<img width="537" height="405" alt="VM Setup 5" src="https://github.com/user-attachments/assets/7d5ee4f6-a35a-486b-aefc-4f4e8823b924" />
+<figcaption>
+   
+   Figure 6: Configure your VM's Network & select **Default switch**
+</figure>
+
+# Step 6:
+<figure>
+<img width="538" height="406" alt="VHD" src="https://github.com/user-attachments/assets/5bf3fb08-06d5-4bb7-9add-3df3613b092e" />
+<figcaption>
+   
+   Figure 7: **80 GB** were allocated as space the VM's VHD (Virtual Hard Drive) this is configured to take up space as **'Dynamic'** to only take the space it needs
+</figure>
+
+
+  # Step 7:
+  <figure>
+<img width="1920" height="1080" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/b4e98e54-4b16-43d8-ba36-dc5a4a8a1c1c" />
+<figcaption>
+   
+   Figure 8: Review your configuration & click **'Finish'**
+</figure>
+
+# Windows Server installation
+In the following steps, install the operating system as you would, installing it is as Windows 10 on a PC or Laptop. **N.B Be sure to select Windows Server 2022 with the Desktop Experience, this will provide you with the necessary GUI needed to navigate the OS.
