@@ -71,7 +71,7 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 <img width="537" height="405" alt="VM Setup 5" src="https://github.com/user-attachments/assets/7d5ee4f6-a35a-486b-aefc-4f4e8823b924" />
 <figcaption>
    
-   Figure 6: Configure your VM's Network & select **Default switch**
+   Figure 6: Configure your VM's Network & select **Default switch** In the case of this lab, a Virtual switch was created in order to join both the Server and PC client.
 </figure>
 
 # Step 6:
@@ -93,3 +93,17 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 
 # Windows Server installation
 In the following steps, install the operating system as you would, installing it is as Windows 10 on a PC or Laptop. **N.B Be sure to select Windows Server 2022 with the Desktop Experience, this will provide you with the necessary GUI needed to navigate the OS.
+
+<h1 align="center">
+  Setting up & preparing your Network environments
+  </h1>
+  
+  I successfully created my Virtual Switch via Hyper-V's **Virtual Switch Manager** for the purposes of the lab. This process allows the connection of the Windows Server & the Windows 10 PC client. The example screenshot    below is a display of the information I used to join the server to my virtual switch:
+  
+<img width="392" height="102" alt="Ipconfig" src="https://github.com/user-attachments/assets/60d2e2e6-6b00-4117-8d61-47771ab238bc" />
+
+Figure 9: To view your Internet Protocol Configuration, use the following command line in CMD: **ipconfig.** For a more detailed overview of this configuration use: **ipconfig/all.**
+</figure>
+
+# On the Windows Server
+From within the control panel, select
