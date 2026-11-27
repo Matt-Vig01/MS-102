@@ -106,4 +106,52 @@ Figure 9: To view your Internet Protocol Configuration, use the following comman
 </figure>
 
 # On the Windows Server
-From within the control panel, select
+From within the control panel, select the following options:
+1. **Network & Internet**
+2. **Network & Sharing centre**
+3. **LAN Connections** (LAB Network in my case)
+4. In the **vEthernet LAB Network status** pane, select **properties**
+5. Select **Internet Protocol Version 4 - TCP/IPv4**, next click on **Properties**
+ <figure>    
+<img width="309" height="347" alt="Screenshot 2026-11-26 191835" src="https://github.com/user-attachments/assets/3660870d-6071-49de-8102-79068e7bb0d5" />
+<figcaption>
+   
+   Figure 10: Select the **Use the following IP address** box & input the the IP address & subnet mask (obtained via 'ipconfig) in the previous. In the **preferred DNS field**, input the same IP address.
+</figure>
+
+# Windows Server Manager
+ <figure>
+<img width="563" height="457" alt="Screenshot 2026-11-26 170001" src="https://github.com/user-attachments/assets/89812749-aa41-4ce4-9f18-74af5bfbd582" />
+<figcaption>
+   
+   Figure 11: In the Server Manager App, select **Local Server** in the left-hand pane. Make the following changes:
+   1. Change the **time zone** to your **correct location.**
+   2. Make sure to download and install the **latest Windows updates & security patches.**
+   3. The **Firewall** for this lab was later set to **'off'**
+   4. Make sure that **Remote Desktop** is **enabled**
+</figure>
+ 
+ 
+ 
+ 
+ 
+ <figure>  
+<img width="946" height="503" alt="Promote" src="https://github.com/user-attachments/assets/96b951ae-6968-448d-9fd7-c521bc9d4f53" />
+<figcaption>
+   
+   Figure 12: The application opens up on start-up. Click on **Manage** then **Add Roles & Features** on the top right of the app window, this will open up the wizard shown in the exibit below.
+</figure>
+
+ <figure> 
+<img width="953" height="503" alt="Screenshot 2026-11-26 195504" src="https://github.com/user-attachments/assets/14d2a5d2-c36b-4163-a206-9902b1076514" />
+<figcaption>
+   
+   Figure 13: In the configuration select **'Active Directory Domain Services'** & **'DNS Services'** add-ons. This exhibit shows the final configuration details.
+</figure>
+
+ <figure> 
+<img width="27" height="27" alt="Screenshot 2026-11-26 194124" src="https://github.com/user-attachments/assets/44494ea4-7743-4fe5-9bd3-de03226eb497" />
+<figcaption>
+   
+   Figure 14: On the top right you will notice the notification in the exhibit, click and select **Promote to Domain Controller** next, select **Create a new forest**, alternatively, you can connect your own domain (If you've purchased one.)
+</figure>
