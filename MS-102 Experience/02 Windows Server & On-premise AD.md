@@ -5,7 +5,7 @@
 An important skill I acquired leading up to setting up an On-premise Active Directory Server was the creation of a VM or 'Virtual Machine' using Microsoft's in-house Hyper-V technology. The process involved creating two machines: One acting as the Windows server itself & the second as a Windows 10 PC client that was later promoted to the Role of Domain Controller. The screenshots below highlight the steps to successfully creating a VM with the application.
 </p>
 
-<p align="center"><strong>N.B The tutorial  in the following screenshots in this lab were performed on a personal home lab and not at Bruxelles Formation DigiCity.</strong> </p>
+<p align="center"><strong>N.B The tutorial  in the following screenshots in this lab were performed on a personal home lab and not at Bruxelles Formation DigiCity. The labs were performed with limited hardware capabilities, therefore not all features were available.</strong> </p>
 
 
 
@@ -128,10 +128,11 @@ From within the control panel, select the following options:
 <figcaption>
    
    Figure 11: In the Server Manager App, select **Local Server** in the left-hand pane. Make the following changes:
-   1. Change the **time zone** to your **correct location.**
-   2. Make sure to download and install the **latest Windows updates & security patches.**
-   3. The **Firewall** for this lab was later set to **'off'**
-   4. Make sure that **Remote Desktop** is **enabled**
+   1. Rename your server by clicking on its **current name** This will prompt a **restart**
+   2. Change the **time zone** to your **correct location.**
+   3. Make sure to download and install the **latest Windows updates & security patches.**
+   4. The **Firewall** for this lab was later set to **'off'**
+   5. Make sure that **Remote Desktop** is **enabled**
 </figure>
  
  
@@ -157,4 +158,12 @@ From within the control panel, select the following options:
 <figcaption>
    
    Figure 14: On the top right you will notice the notification in the exhibit, click and select **Promote to Domain Controller** next, select **Create a new forest**, alternatively, you can connect your own domain (If you've purchased one.)
+</figure>
+
+# The Windows 10 PC client
+ <figure> 
+<img width="303" height="370" alt="Screenshot 30" src="https://github.com/user-attachments/assets/e7fb7068-d77e-440a-a2a0-47d6032e615e" />
+<figcaption>
+   
+   Figure 15: Go into the **System properties** under **'Member of:'** select **domain** and enter your domains credientials to join the client PC to it.
 </figure>
