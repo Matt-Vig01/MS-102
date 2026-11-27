@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
- All projects and demonstrations are performed in personal laboratory or authorised training environments.
+ All projects and demonstrations are performed in personal laboratory.
 Screenshots and configuration examples are provided for educational and portfolio purposes. Sensitive information and credentials are excluded for privacy reasons.
 </p>.
 
@@ -107,3 +107,10 @@ Security Monitoring
 - PowerShell
 
 - Hyper-V
+
+<h1 align="center">
+  The future
+</h1>
+<p align="center">  
+  
+Watch this space for my upcoming experience developments as I work towards obtaining my AZ-104 certification.
