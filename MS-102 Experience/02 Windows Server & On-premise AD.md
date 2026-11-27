@@ -1,10 +1,13 @@
 <h1 align="center">
   Virtualisation with Hyper-V
 </h1>
+<p align="justify">
+An important skill I acquired leading up to setting up an On-premise Active Directory Server was the creation of a VM or 'Virtual Machine' using Microsoft's in-house Hyper-V technology. The process involved creating two machines: One acting as the Windows server itself & the second as a Windows 10 PC client that was later promoted to the Role of Domain Controller. The screenshots below highlight the steps to successfully creating a VM with the application.
+</p>
 
-An important skill I acquired leading up to setting up an On-premise Active Directory Server was the creation of a VM or 'Virtual Machine' using Microsoft's in-house Hyper-V technology. The process involved creating two machines: One acting as the Windows server itself & the second as a Windows 10 PC client that was later promoted to the Role of Domain Controller. The screenshots below highlight the steps to successfully creating a VM with the application. 
+<p align="center"><strong>N.B The tutorial  in the following screenshots in this lab were performed on a personal home lab and not at Bruxelles Formation DigiCity.</strong> </p>
 
-**N.B The tutorial  in the following screenshots in this lab were performed on a personal home lab and not at Bruxelles Formation DigiCity.**
+
 
 # Disk partitioning process
 <figure>
