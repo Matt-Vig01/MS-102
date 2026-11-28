@@ -11,7 +11,7 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 
 # Disk partitioning process
 <figure>
- <img width="1920" height="1080" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/3a98979c-d7dd-44bc-9f83-502b5143a65f" />
+ <img width="1920" height="1080" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/9212da06-0a44-477e-bab8-755fbe1b2a5f" />
  <figcaption>
    Figure 1: Shrinking the volume of an existing SSD.
      </figcaption>
