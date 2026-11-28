@@ -42,13 +42,12 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 
 ## Step 2:
 <figure>
-<img width="551" height="407" alt="VM Setup 2" src="https://github.com/user-attachments/assets/e967ab82-4040-43a3-a0c1-a83bea9e4243" />
+<img width="1920" height="1080" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/4f17bdf5-1aea-4828-aac9-313fd9b8926b" />
 <figcaption>
-   
-  
   Figure 3: Specify the **name and storage location** of your VM. Place it in the **DC01/CONFIG** folder path that was created on your storage device.
   </figcaption>
 </figure>
+
 
 **Pro tip:** Disable checkpoints to avoid any technical inconvieniences.
 
