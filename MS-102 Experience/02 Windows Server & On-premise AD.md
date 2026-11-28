@@ -33,7 +33,7 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
   # Creating a VM
  ## Step 1:
 <figure>
-<img width="959" height="499" alt="VM Setup s1" src="https://github.com/user-attachments/assets/5fd6a5c3-f455-4956-90ba-163bd3bb1589" />
+<img width="1920" height="1080" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/6de7f241-566a-4680-8d38-3a4d1e9b9dd6" />
  <figcaption>
    
    Figure 2: Right-click on your local machine and select, hover over ***New*** and click ***Create Virtual Machine.***  
