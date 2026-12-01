@@ -93,7 +93,7 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
    Figure 8: Review your configuration & click **'Finish'**
 </figure>
 
-# Windows Server installation
+# Windows Server & Active Directory installation
 In the following steps, install the operating system as you would, installing it is as Windows 10 on a PC or Laptop. **N.B Be sure to select Windows Server 2022 with the Desktop Experience, this will provide you with the necessary GUI needed to navigate the OS.
 
 <h1 align="center">
