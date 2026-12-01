@@ -7,5 +7,6 @@ Inside Microsoft's cloud interface, we land on the the MS365 Admin Center. This 
 <figure>
 <img width="926" height="497" alt="Admin Center Home" src="https://github.com/user-attachments/assets/5b5945bb-b487-4133-82a5-33d59314d2d7" />
 <figcaption>
-   Figure 1: 
+   
+ Figure 16: Shown in this exhibit, the landing page of the **MS365 Admin Center**, this gives us an **overview** of the users that are in our organisation as well as information about the **Licenses** assigned to them. 
 </figure>
