@@ -4,5 +4,8 @@
 
 Inside Microsoft's cloud interface, we land on the the MS365 Admin Center. This gives us a compact, at a glance yet comprehensive overview of the features & services available in our tentant. This portal allows us to effectively create, manage  & assign licenses to our organisation's cloud based users. A **Student .onmicrosoft** tenant was created for illustrative purposes. 
 
-
+<figure>
 <img width="926" height="497" alt="Admin Center Home" src="https://github.com/user-attachments/assets/5b5945bb-b487-4133-82a5-33d59314d2d7" />
+<figcaption>
+   Figure 1: 
+</figure>
