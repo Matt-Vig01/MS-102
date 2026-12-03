@@ -46,7 +46,7 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 <img width="1920" height="1080" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/4f17bdf5-1aea-4828-aac9-313fd9b8926b" />
 <figcaption>
   
-  *Figure 3:* Specify the **name and storage location** of your VM. Place it in the **DC01/CONFIG** folder path that was created on your storage device.
+  *Figure 3:* Specify the ***name and storage location*** of your VM. Place it in the ***DC01/CONFIG*** folder path that was created on your storage device.
   </figcaption>
 </figure>
 
@@ -83,7 +83,7 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 <img width="538" height="406" alt="VHD" src="https://github.com/user-attachments/assets/5bf3fb08-06d5-4bb7-9add-3df3613b092e" />
 <figcaption>
    
-   *Figure 7:* **80 GB** were allocated as space the VM's VHD (Virtual Hard Drive) this is configured to take up space as **'Dynamic'** to only take the space it needs
+   *Figure 7:* **80 GB** were allocated as space the VM's VHD (Virtual Hard Drive) this is configured to take up space as ***'Dynamic'*** to only take the space it needs
 </figure>
 
 
@@ -144,21 +144,21 @@ From within the control panel, select the following options:
 <img width="946" height="503" alt="Promote" src="https://github.com/user-attachments/assets/96b951ae-6968-448d-9fd7-c521bc9d4f53" />
 <figcaption>
    
-   *Figure 12:* The application opens up on start-up. Click on **Manage** then **Add Roles & Features** on the top right of the app window, this will open up the wizard shown in the exibit below.
+   *Figure 12:* The application opens up on start-up. Click on ***Manage*** then ***Add Roles & Features*** on the top right of the app window, this will open up the wizard shown in the exibit below.
 </figure>
 
  <figure> 
 <img width="953" height="503" alt="Screenshot 2026-11-26 195504" src="https://github.com/user-attachments/assets/14d2a5d2-c36b-4163-a206-9902b1076514" />
 <figcaption>
    
-   *Figure 13:* In the configuration select **'Active Directory Domain Services'** & **'DNS Services'** add-ons. This exhibit shows the final configuration details.
+   *Figure 13:* In the configuration select ***'Active Directory Domain Services'*** & ***'DNS Services'*** add-ons. This exhibit shows the final configuration details.
 </figure>
 
  <figure> 
 <img width="27" height="27" alt="Screenshot 2026-11-26 194124" src="https://github.com/user-attachments/assets/44494ea4-7743-4fe5-9bd3-de03226eb497" />
 <figcaption>
    
-   *Figure 14:* On the top right you will notice the notification in the exhibit, click and select **Promote to Domain Controller** next, select **Create a new forest**, alternatively, you can connect your own domain (If you've purchased one.)
+   *Figure 14:* On the top right you will notice the notification in the exhibit, click and select ***Promote to Domain Controller*** next, select ***Create a new forest***, alternatively, you can connect your own domain (If you've purchased one.)
 </figure>
 
 # The Windows 10 PC client
@@ -166,5 +166,5 @@ From within the control panel, select the following options:
 <img width="303" height="370" alt="Screenshot 30" src="https://github.com/user-attachments/assets/e7fb7068-d77e-440a-a2a0-47d6032e615e" />
 <figcaption>
    
-   *Figure 15:* Go into the **System properties** under **'Member of:'** select **domain** and enter your domains credientials to join the client PC to it.
+   *Figure 15:* Go into the ***System properties*** under ***'Member of:'*** select ***domain*** and enter your domains credientials to join the client PC to it.
 </figure>
