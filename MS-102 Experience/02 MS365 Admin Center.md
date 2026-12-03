@@ -8,7 +8,7 @@ Inside Microsoft's cloud interface, we land on the the MS365 Admin Center. This 
 <img width="926" height="497" alt="Admin Center Home" src="https://github.com/user-attachments/assets/5b5945bb-b487-4133-82a5-33d59314d2d7" />
 <figcaption>
    
- Figure 16: Shown in this exhibit, the landing page of the **MS365 Admin Center**, this gives us an **overview** of the users that are in our organisation as well as information about the **Licenses** assigned to them. In the left hand pane, we are able to view the different user states: **Active users**, **Guest users** & **Deleted users** (Recoverable for 30 days) By default not all items are visible, to display all of them, click on **Show all** at the bottom of the navigation pane. 
+*Figure 16:* Shown in this exhibit, the landing page of the **MS365 Admin Center**, this gives us an **overview** of the users that are in our organisation as well as information about the **Licenses** assigned to them. In the left hand pane, we are able to view the different user states: **Active users**, **Guest users** & **Deleted users** (Recoverable for 30 days) By default not all items are visible, to display all of them, click on **Show all** at the bottom of the navigation pane. 
 </figure>
 
 # Licenses
@@ -18,3 +18,25 @@ Inside Microsoft's cloud interface, we land on the the MS365 Admin Center. This 
    
  Figure 17: In the **'Licenses** section, we have an overview of all the purchased & currently active licenses. This allows us to keep track of how many licenses we have successfully assigned & how many licenses are available. 
 </figure>
+
+# Creating users
+<h2>
+Single user creation
+</h2>
+
+<figure>
+<img width="1920" height="1080" alt="Active_users single" src="https://github.com/user-attachments/assets/9f457532-15ca-4f6a-be54-6eadd7885d6b" />
+<figcaption>
+   
+ *Figure 18:* In the **Active users** section, we click on **add a user** to begin the user creation process. 
+</figure>
+
+<h3>
+Setting up the basics
+ </h3>
+
+ <figure>
+ <img width="1920" height="1080" alt="Single User creation - Basic setup" src="https://github.com/user-attachments/assets/5bf46616-0efb-49e0-bf47-0d59de11ace0" />
+<figcaption>
+   
+*Figure 19:* On this screen, we set our user's basic information, this includes **First & Last names**, **Display name** as well as their **Username @ the domain name** For the password creation, Microsoft will suggest an automatically generated password, this is optional. It is **recommended** that the user change their password when they first sign in. 
