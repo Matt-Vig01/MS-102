@@ -19,7 +19,7 @@ An important skill I acquired leading up to setting up an On-premise Active Dire
 </figure>
 
 # Folder structure:
-- Within the SSD, create 2 folders: **CONFIG & HDD.** These folders are used to store VM **virtual components**
+- Within the SSD, create 2 folders: ***CONFIG & HDD.*** These folders are used to store VM ***virtual components***
 
 # VM Setup with Hyper-V
 ## Core hardware requirements
