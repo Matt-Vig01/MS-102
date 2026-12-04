@@ -64,3 +64,38 @@ Role assignments (optional)
 <h3>
 Some common examples of role assignments
  </h3>
+ 
+ - **Global Administrator:** Has broad tenant-wide control, configuring domains & subscriptions. (Highest previledge)
+ - **User Administrator:** Responsible for creating new user accounts, modifying attributes, assigning licensing licenses, etc. 
+ - **Exchange Administrator:** Creation of mailboxes, managing distribution groups, mailflow, forwarding. 
+ - **Sharepoint Administrator:** Creating & managing Sharepoint sites, site permissions, storage limits, access & sharing.  
+ - **Teams Administrator:** Managing Teams & organisation-wide settings, messaging policies, guest access.
+ - **Security Administrator:** Manage security configurations, review security alerts, identity & access. (Security-focused)
+ - **Reader roles:** These roles have tenant-wide viewing access, however they are not able to make modifications.
+
+<h2>
+Bulk user creation
+ </h2>
+    
+<figure>
+<img width="1920" height="1080" alt="Active users_Multiple" src="https://github.com/user-attachments/assets/e52c392c-88d1-4889-ab18-d986ef981e6b" />
+ <img width="1920" height="1080" alt="Multiple user creation" src="https://github.com/user-attachments/assets/47495966-ab50-4219-b1bb-868b40c0ebd4" />
+<figcaption>
+   
+*Figure 22 & 23:* In the active users tab, select ***Add multiple users.*** This allows you to fill in the relevant information in the required fields simultaneously.
+
+<h3>
+Creation using a CSV file
+</h3>
+
+<figure>
+<img width="959" height="412" alt="CSV creation " src="https://github.com/user-attachments/assets/6a609f89-a055-4ef7-b9e0-2b043327abe2" />
+<figcaption>
+   
+*Figure 24:* Using the official template offered by Microsoft, it is possible to create over 100 users at once using a CSV file. All the relevant & required fields are already formatted.  
+
+<p>
+ Below, the link to the format sample provided by Microsoft (as shown in the exhibit above) 
+</p>
+
+[CSV_User_sample](https://1drv.ms/x/c/bcf587b7251101f9/IQDHfFPmGmt0QojnP9iZLtasAQh9x4aA7-999slnFelRWSo?e=oObIVJ)
