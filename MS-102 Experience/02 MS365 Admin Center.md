@@ -98,4 +98,6 @@ Creation using a CSV file
  Below, the link to the format sample provided by Microsoft (as shown in the exhibit above) 
 </p>
 
-[CSV_User_sample](https://1drv.ms/x/c/bcf587b7251101f9/IQDHfFPmGmt0QojnP9iZLtasAQh9x4aA7-999slnFelRWSo?e=oObIVJ)
+<a href="https://1drv.ms/x/c/bcf587b7251101f9/IQDHfFPmGmt0QojnP9iZLtasAQh9x4aA7-999slnFelRWSo?e=SZNf9i" target="_blank">
+    CSV_User_Template
+</a>
